@@ -21,7 +21,8 @@ if (media.round.src) {
   video = document.createElement("video");
   video.controls = true;
   video.playsInline = true;
-  video.preload = "metadata";
+  video.preload = "none";
+  if (media.round.poster) video.poster = media.round.poster;
   for (const [code, label, src] of [
     ["en", "English", media.round.captionsEn], ["zh", "中文", media.round.captionsZh]
   ]) {
@@ -52,7 +53,7 @@ function setLanguage(code) {
   languageButton.textContent = chinese ? "EN" : "中文";
   languageButton.ariaLabel = chinese ? "Switch to English" : "切换为中文";
   if (photo) photo.alt = chinese ? media.training.altZh || "骑手训练照片" : media.training.altEn || "Riding practice";
-  if (video) video.ariaLabel = chinese ? "完整障碍赛轮次" : "A full jumping round";
+  if (video) video.ariaLabel = chinese ? "苏若水与 INFERNO 的障碍赛视频" : "Sophia and INFERNO in the jumping arena";
 }
 let initialLanguage = "en";
 try { initialLanguage = localStorage.getItem("sophia-portfolio-language") || "en"; } catch {}

@@ -1,23 +1,14 @@
 # 苏若水 · 骑手作品集
 
-双击 `index.html` 即可离线浏览。首次进入为英文，页首可切换中文。复制或托管时请保留整个文件夹结构。
+双击 `index.html` 可离线浏览。网页默认使用英文，页首可切换中文。
 
-## 更换摄影与比赛视频
+## 照片和视频
 
-- **首屏封面**：在 `index.html` 的 `.hero-art` 中把图片路径换为本人的横幅照片，并更新 `.cover-credit` 中的署名与链接。建议选骑手在画面右侧、左侧留有空间的横图。手机端取景位置由 `style.css` 中的 `.hero-art img` 控制。
-- **比赛和训练**：把文件放入 `media/`，在 `media.js` 将 `round.src` 设为视频路径（如 `media/round.mp4`），把 `training.src` 设为训练照片路径（如 `media/training.jpg`）。通过 `altEn`、`altZh` 填写照片描述。字幕可填入 `captionsEn`、`captionsZh`，采用 WebVTT 格式。配置完成后刷新，实拍资料会取代占位摄影和待补充标签。
-- **马房手记**：在 `.stable-image` 中替换图片路径，并更新图片署名。
-- **双语正文**：`index.html` 中的可见文字为英文，对应元素的 `data-zh` 为中文。
+摄影和比赛录像由学员方面提供。桌面和手机封面分别使用横版和竖版跨栏照。“赛场与训练”中的视频为苏若水与 INFERNO 参加 1.20–1.30 米级别比赛的录像。网页版本使用 H.264 编码，点击播放时加载。
 
-## 参考与素材
+- 封面、骑手简介和马房照片的文件路径在 `index.html`；拍摄画面存放于 `media/`。
+- 比赛视频、海报、场地障碍照片及其描述在 `media.js` 中设置。可通过 `captionsEn` 和 `captionsZh` 配置 WebVTT 字幕。
+- 英文正文和对应的 `data-zh` 中文译文在 `index.html`。成绩和等级记录下附中国马协官方材料。
+- 更换素材后，将网站文件一起发布，保留 `assets/` 和 `media/` 的相对路径。
 
-页面布局参考 [Sophia Hill Equestrian](https://sophiahillequestrian.com/)。下列照片用于暂时代替实拍素材，图中人物和马匹均为示意。
-
-| 位置 | 摄影 | 来源 |
-| --- | --- | --- |
-| 首屏 | Gustavo Fring | [Pexels 原图](https://www.pexels.com/photo/woman-in-white-shirt-riding-a-horse-4895011/) |
-| 比赛视频封面 | Андрей | [Pexels 原图](https://www.pexels.com/photo/an-equestrian-in-action-10932276/) |
-| 训练场地 | Dreamscolor Media | [Pexels 原图](https://www.pexels.com/photo/horse-jumping-obstacle-on-sand-18966701/) |
-| 马房手记 | Anastasia Shuraeva | [Pexels 原图](https://www.pexels.com/photo/a-horse-in-the-stable-7671245/) |
-
-字体 Cormorant Garamond 的许可保存在 `assets/FONT-LICENSE.txt`。
+页面布局参考 [Sophia Hill Equestrian](https://sophiahillequestrian.com/)。字体 Cormorant Garamond 的许可见 `assets/FONT-LICENSE.txt`。

@@ -133,5 +133,16 @@ html:lang(zh-Hans) .facts dd{font-size:clamp(1.45rem,2.2vw,2.1rem)}
 .records .unverified{color:#74532e;font-size:.9rem;margin-top:.65rem;font-weight:600}
 @media(max-width:800px){.honours-layout{grid-template-columns:1fr;gap:2rem}}
 @media(max-width:620px){.records li{grid-template-columns:1fr;gap:.35rem}.record-year{padding:0}.mast nav a{white-space:nowrap}}
+.rider-portrait{width:100%;height:auto;max-height:40rem;object-fit:contain}
+.rider-bio h2{margin-bottom:1.4rem}
+.hero-art img{object-position:50% 40%}
+.hero:after{background:linear-gradient(180deg,#111616ae,transparent 30%,transparent 61%,#0d14158a),linear-gradient(90deg,#101818bd,#13171736 52%,transparent 76%)}
+#training{aspect-ratio:1199/799}
+#round{aspect-ratio:1.83}
+@media(max-width:620px){
+ .hero-art img{object-position:50% 50%}
+ .hero:after{background:linear-gradient(180deg,#1217179c,transparent 23%,#1117171a 43%,#131919cf 83%,#121818ea)}
+ .rider-portrait{max-height:29rem}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
