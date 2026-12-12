@@ -1,4 +1,36 @@
 const languageButton = document.querySelector("#language");
+const menuButton = document.querySelector("#menu");
+const navigation = document.querySelector("#site-nav");
+
+function closeMenu() {
+  menuButton.setAttribute("aria-expanded", "false");
+}
+menuButton.addEventListener("click", () => {
+  const expanded = menuButton.getAttribute("aria-expanded") === "true";
+  menuButton.setAttribute("aria-expanded", String(!expanded));
+});
+navigation.addEventListener("click", closeMenu);
+document.addEventListener("click", event => {
+  if (!event.target.closest(".topbar")) closeMenu();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    menuButton.focus();
+  }
+});
+window.matchMedia("(max-width:700px)").addEventListener("change", closeMenu);
+
+function revealLinkedRecord() {
+  const record = document.getElementById(location.hash.slice(1));
+  const group = record?.closest(".record-group");
+  if (group && !group.open) {
+    group.open = true;
+    record.scrollIntoView({block: "start"});
+  }
+}
+window.addEventListener("hashchange", revealLinkedRecord);
+revealLinkedRecord();
 const translations = Array.from(document.querySelectorAll("[data-zh]"), element => ({
   element,
   english: element.innerHTML

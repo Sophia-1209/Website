@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#202a2b">
+  <meta name="theme-color" content="#162c4d">
   <meta name="description" content="Sophia (Ruoshui) Su’s equestrian portfolio. Show jumping, riding media and a stable journal in development.">
   <title>Sophia Su · Equestrian Portfolio</title>
   <link rel="stylesheet" href="style.css">
@@ -15,29 +15,38 @@
   <header class="mast">
     <div class="wrap topbar">
       <a href="#top" class="brand" aria-label="Sophia Su Equestrian"><i class="monogram" aria-hidden="true">S<span>S</span></i><span class="wordmark">Sophia Su<small>Equestrian</small></span></a>
-      <nav aria-label="Sections"><a href="#rider" data-zh="骑手简介">The rider</a><a href="#honours" data-zh="成绩荣誉">Honours</a><a href="#media" data-zh="影像档案">Media</a><a href="#project" data-zh="马房手记">Stable journal</a></nav>
+      <button id="menu" type="button" aria-controls="site-nav" aria-expanded="false"><span class="menu-lines" aria-hidden="true"></span><span data-zh="菜单">Menu</span></button>
+      <nav id="site-nav" aria-label="Sections"><a href="#top" data-zh="首页">Home</a><a href="#rider" data-zh="骑手简介">About</a><a href="#honours" data-zh="成绩荣誉">Results</a><a href="#media" data-zh="比赛影像">Media</a><a href="#project" data-zh="马房手记">Stable journal</a></nav>
       <button id="language" type="button" aria-label="切换为中文">中文</button>
     </div>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <picture class="hero-art"><source media="(max-width:620px)" srcset="media/jump-mobile.webp"><img src="media/jump-cover.webp" width="1920" height="1277" alt="" fetchpriority="high"></picture>
-      <div class="wrap hero-inner"><div class="hero-copy">
-        <p class="eyebrow accent" data-zh="场地障碍骑手">Show jumping rider</p>
-        <h1 id="hero-title">Sophia <i>Su</i></h1>
-        <p class="subtitle"><span lang="zh-Hans">苏若水</span><b aria-hidden="true"></b><span data-zh="骑手个人作品集">Equestrian portfolio</span></p>
-        <a href="#rider" class="hero-link" data-zh="认识若水">Meet the rider</a>
+      <h1 id="hero-title" class="visually-hidden" data-zh="苏若水 · 骑手作品集">Sophia Su Equestrian</h1>
+      <div class="wrap hero-inner">
+        <div class="highlights">
+          <a href="#media"><h2 data-zh="场地障碍">Show jumping</h2><p data-zh="1.20–1.30 米级别">1.20–1.30 m class</p><span data-zh="观看若水与 INFERNO 的比赛">Watch Sophia ride INFERNO</span></a>
+          <a href="#record-0-0"><h2 data-zh="全国锦标赛">National championships</h2><p data-zh="2023 青少年三项赛 · 团体铜牌">Team bronze · Youth eventing 2023</p><span data-zh="陕西省青少年马术队 · 搭档朵拉">Team Shaanxi · Riding Dora</span></a>
+          <a href="#record-1-0"><h2 data-zh="全国排名">National rankings</h2><p data-zh="2023 青少年三项赛全国第 7 名">7th nationwide · U18 eventing 2023</p><span data-zh="中国马术协会 · 20 积分">Chinese Equestrian Association · 20 points</span></a>
+        </div>
       </div>
-      <div class="hero-bottom">
-        <dl class="facts"><div><dt data-zh="骑乘项目">Discipline</dt><dd data-zh="场地障碍">Show jumping</dd></div><div><dt data-zh="参赛高度">Competition height</dt><dd>1.20 <i>m</i></dd></div><div><dt data-zh="家乡">Hometown</dt><dd data-zh="中国，西安">Xi’an, China</dd></div></dl>
-      </div></div>
     </section>
     <section class="wrap rider section" id="rider" aria-labelledby="rider-title">
       <img class="rider-portrait" src="media/rider-portrait.webp" width="900" height="1350" alt="" loading="lazy">
-      <div class="rider-bio"><p class="eyebrow accent" data-zh="骑手简介">The rider</p><h2 id="rider-title"><span data-zh="从西安">From Xi’an</span><br><i data-zh="到纽约">to New York.</i></h2><p class="lead" data-zh="苏若水，英文名 Sophia。她来自西安，在纽约州读书，参加 1.20 米级别的场地障碍比赛。">Ruoshui Su, who goes by Sophia, grew up in Xi’an and studies in New York. She competes in 1.20 m show jumping.</p>
+      <div class="rider-bio"><h2 id="rider-title" data-zh="关于苏若水">About Sophia Su</h2><p class="lead" data-zh="苏若水，英文名 Sophia。她来自西安，在纽约州读书，参加 1.20 米级别的场地障碍比赛。">Ruoshui Su, who goes by Sophia, grew up in Xi’an and studies in New York. She competes in 1.20 m show jumping.</p>
       <p data-zh="在马房里，一匹马每天会接触马工、骑手和教练。若水想把他们各自留意到的细节放进同一份记录里。这是她构思马房手记的起点。">A groom, a rider and a coach each see a different part of a horse’s day. Sophia’s idea for a stable journal began with a question about how to bring those observations together.</p>
       <a href="#project" class="text-link" data-zh="了解马房手记">Explore the stable journal</a></div>
     </section>
+    <section id="media" class="archive section" aria-labelledby="media-title"><div class="wrap">
+      <div class="section-head"><h2 id="media-title" data-zh="比赛影像">Competition media</h2></div>
+      <div class="media-grid">
+        <figure><div id="round" class="media-slot"><div class="placeholder"><img src="media/round-poster.webp" width="1100" height="600" loading="lazy" alt=""></div></div>
+          <figcaption><h3 data-zh="与 INFERNO 的障碍赛">In the ring with INFERNO</h3><span class="format" data-zh="1.20–1.30 米 · 比赛视频">1.20–1.30 m · Film</span></figcaption></figure>
+        <figure><div id="training" class="media-slot"><div class="placeholder"><img src="media/over-fences.webp" width="1199" height="799" loading="lazy" alt=""></div></div>
+          <figcaption><h3 data-zh="越过障碍">Over the fence</h3><span class="format" data-zh="赛场摄影">Competition photograph</span></figcaption></figure>
+      </div>
+    </div></section>
     <section id="honours" class="honours section" aria-labelledby="honours-title">
       <div class="wrap honours-layout">
         <div><p class="eyebrow accent">2022 – 2023</p><h2 id="honours-title" data-zh="马术成绩与荣誉">Equestrian achievements &amp; honours</h2></div>
@@ -143,15 +152,6 @@
         </div>
       </div>
     </section>
-    <section id="media" class="archive section" aria-labelledby="media-title"><div class="wrap">
-      <div class="section-head"><div><p class="eyebrow accent" data-zh="影像档案">Media archive</p><h2 id="media-title" data-zh="赛场与训练">In the arena.</h2></div></div>
-      <div class="media-grid">
-        <figure><div id="round" class="media-slot"><div class="placeholder"><img src="media/round-poster.webp" width="1100" height="600" loading="lazy" alt=""></div></div>
-          <figcaption><h3 data-zh="与 INFERNO 的障碍赛">In the ring with INFERNO</h3><span class="format" data-zh="1.20–1.30 米 · 比赛视频">1.20–1.30 m · Film</span></figcaption></figure>
-        <figure><div id="training" class="media-slot"><div class="placeholder"><img src="media/over-fences.webp" width="1199" height="799" loading="lazy" alt=""></div></div>
-          <figcaption><h3 data-zh="越过障碍">Over the fence</h3><span class="format" data-zh="赛场摄影">Competition photograph</span></figcaption></figure>
-      </div>
-    </div></section>
     <section id="project" class="wrap journal section" aria-labelledby="project-title">
       <figure class="stable-image"><img src="media/horse-portrait.webp" width="900" height="1200" alt="" loading="lazy"></figure>
       <div class="project-copy"><p class="eyebrow accent" data-zh="小程序 · 设计中">Project in development</p><h2 id="project-title" data-zh="马房手记">The stable <i>journal.</i></h2>
@@ -162,6 +162,7 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><span>Sophia Su <i>·</i> 苏若水</span><a href="#top" data-zh="回到顶部">Back to top</a></div></footer>
+  <footer><div class="wrap"><p>Sophia Su <span lang="zh-Hans">苏若水</span></p><div class="footer-links"><a href="#rider" data-zh="骑手简介">About</a><a href="#honours" data-zh="成绩荣誉">Results</a><a href="#media" data-zh="比赛影像">Media</a><a href="#top" data-zh="回到顶部">Back to top</a></div></div></footer>
 </body>
 </html>
+
