@@ -61,6 +61,7 @@ h3 { font-size: clamp(1.15rem,1.5vw,1.5rem); line-height: 1.25; color: var(--nav
 .rider-bio h2 { margin-bottom: 1.25rem; }
 .lead { font-size: clamp(1.16rem,1.6vw,1.45rem); line-height: 1.55; }
 .rider-bio p+p,.project-copy h2+p { margin-top: 1rem; color: var(--body); }
+.rider-bio a+p { margin-top: 1.4rem; color: var(--body); }
 .text-link { display: inline-block; color: var(--blue); border-bottom: 1px solid currentColor; font-weight: 600; margin-top: 1.3rem; }
 .archive { background: var(--mist); }
 .section-head { margin-bottom: 1.8rem; }
@@ -74,6 +75,15 @@ h3 { font-size: clamp(1.15rem,1.5vw,1.5rem); line-height: 1.25; color: var(--nav
 .media-grid .format { display: block; margin-top: .25rem; }
 .honours { border-top: 1px solid var(--line); }
 .honours-layout { display: grid; grid-template-columns: .75fr 1.25fr; gap: 7%; }
+.athlete-title { margin-top: 1.65rem; padding-left: 1rem; border-left: 3px solid var(--blue); }
+.athlete-title .eyebrow { margin-bottom: .2rem; }
+.results-links { display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; margin-top: 1.5rem; }
+.results-links a { color: var(--blue); font-size: .92rem; text-decoration: underline; text-underline-offset: .25rem; }
+.regional h3 { font-size: 1.1rem; line-height: 1.4; margin-bottom: .35rem; }
+.regional p:not(.unverified) { color: var(--body); }
+@media(min-width:901px) and (min-height:620px) {
+  .honours-layout > :first-child { position: sticky; top: 3rem; align-self: start; }
+}
 .honours-groups,.notebook { border-bottom: 1px solid var(--line); }
 details { border-top: 1px solid var(--line); }
 summary { position: relative; list-style: none; cursor: pointer; padding: 1rem 2rem 1rem 0; font-size: 1.15rem; font-weight: 600; color: var(--navy); }
